@@ -1,0 +1,14 @@
+langchain
+langchain>=0.3.0
+langchain-community
+langchain_groq
+langchain-core
+langchain-text-splitters
+langchain-classic
+chromadb
+streamlit
+pandas
+python-dotenv
+sentence-transformers
+langchain_huggingface
+torch
